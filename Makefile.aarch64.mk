@@ -23,6 +23,7 @@ $(LIB) : $(C_OBJ)
 	$(AR) rcs $(LIB) $(C_OBJ)
 
 $(OBJ_DIR)/%.o: $(C_SRC_DIR)/%.c 
+	@/bin/mkdir -p $(OBJ_DIR) $(LIB_DIR)
 	$(CC) $(INCLUDE_DIRS) $(C_FLAGS) $(OPTIMIZATION_FLAGS) -c $< -o $@
 
 
