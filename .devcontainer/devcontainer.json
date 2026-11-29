@@ -1,7 +1,6 @@
 {
     "name": "minimalstdio",
-    "image": "ghcr.io/stephanfr/aarch64-bare-metal-toolchain:13.3.rel1",
-    "postCreateCommand": "test -x /opt/arm-gnu-toolchain-15.2.rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc || (curl -fsSL https://developer.arm.com/-/media/Files/downloads/gnu/15.2.rel1/binrel/arm-gnu-toolchain-15.2.rel1-x86_64-aarch64-none-elf.tar.xz | tar -xJ -C /opt)",
+    "image": "ghcr.io/stephanfr/aarch64-bare-metal-toolchain:15.2.rel1",
     "remoteEnv": {
         "TOOLS": "/opt",
         "THIRD_PARTY": "/opt",
